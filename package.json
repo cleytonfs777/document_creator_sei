@@ -1,0 +1,8 @@
+{
+  "name": "projeto-cria-documento-sei",
+  "private": true,
+  "description": "Dependência só para o Railway Infrastructure as Code (.railway/railway.ts)",
+  "dependencies": {
+    "railway": "^3.12.0"
+  }
+}

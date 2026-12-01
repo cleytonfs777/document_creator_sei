@@ -1,0 +1,268 @@
+{
+  "autoridades": [
+    {
+      "nome": "Marcely Izabel de Oliveira Camargos",
+      "destinatario": "Comandante do 1º BBM",
+      "sexo": "F",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Vitor Costa Leite",
+      "destinatario": "Comandante do 2º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Marcos Anderson Viana Soares",
+      "destinatario": "Comandante do 3º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Fabrício Silva Araújo",
+      "destinatario": "Comandante do 4º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Ana Paula Borges",
+      "destinatario": "Comandante do 5º BBM",
+      "sexo": "F",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Luciano Barbosa de Souza",
+      "destinatario": "Comandante do 6º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Fábio Gonçalves Spinola",
+      "destinatario": "Comandante do 7º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Josias Soares de Freitas Junior",
+      "destinatario": "Comandante do 8º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Ulisses Silva de Oliveira",
+      "destinatario": "Comandante do 9º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Wan Jonhson de Araújo Maia Júnior",
+      "destinatario": "Comandante do 10º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Janine Gonçalves de Faria Rocha",
+      "destinatario": "Comandante do 11º BBM",
+      "sexo": "F",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Marcos Vinicios de Assis",
+      "destinatario": "Comandante do 12º BBM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Welter Alves das Chagas",
+      "destinatario": "Comandante do BOA",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Rafael Neves Cosendey",
+      "destinatario": "Comandante do BEMAD",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Geraldo Aparecido Coelho",
+      "destinatario": "Comandante da 1ª CIA IND Poços de Caldas",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Ronaldo Rosa de Lima",
+      "destinatario": "Comandante da 2ª CIA IND Barbacena",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Arthur Fábio Ferreira",
+      "destinatario": "Comandante da 5ª CIA IND Sete Lagoas",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Wagner Rogério Lopes Ribeiro",
+      "destinatario": "Comandante da 6ª CIA IND Diamantina",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Mauro Martins da Silva",
+      "destinatario": "Comandante da 7ª CIA IND Pouso Alegre",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Paulo Eduardo Santiago Mesquita",
+      "destinatario": "Chefe do COBOM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Ramon Leroy",
+      "destinatario": "Chefe do CSM",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Marcus Vinicius de Siqueira Flores",
+      "destinatario": "Chefe do CAT",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Ivan Santos Pereira Neto",
+      "destinatario": "Comandante da ABM",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Robespierre de Oliveira Silva",
+      "destinatario": "Controlador Setorial",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Peron Batista da Silva Laignier",
+      "destinatario": "Assessor de Assistência à Saúde – AAS",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Andrea Coutinho Martins",
+      "destinatario": "Chefe de Gabinete do Comando-Geral",
+      "sexo": "F",
+      "PG": "Capitão"
+    },
+    {
+      "nome": "João Guilherme Britto Vieira",
+      "destinatario": "Corregedor do CBMMG",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Stella Coeli Flori Maciel Nunes Vieira",
+      "destinatario": "Diretora de Logística e Finanças",
+      "sexo": "F",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Rubens Fernandes de Oliveira",
+      "destinatario": "Diretor de Recursos Humanos",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Elias José Luciano",
+      "destinatario": "Chefe da Primeira Seção do Estado-Maior",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Paulo Afonso Montezano Crispim",
+      "destinatario": "Chefe da Segunda Seção do Estado-Maior",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Peterson José Paiva Monteiro",
+      "destinatario": "Chefe da Terceira Seção do Estado-Maior",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Karla Lessa Alvarenga Leal",
+      "destinatario": "Chefe da Quarta Seção do Estado-Maior",
+      "sexo": "F",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Ana Carolina Nunes de Oliveira",
+      "destinatario": "Chefe da Quinta Seção do Estado-Maior",
+      "sexo": "F",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Pedro Luiz Santos Marques",
+      "destinatario": "Ajudante-Geral",
+      "sexo": "M",
+      "PG": "Tenente-Coronel"
+    },
+    {
+      "nome": "Jordana de Oliveira Filgueiras Daldegan",
+      "destinatario": "Comandante-Geral",
+      "sexo": "F",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Moisés Magalhães de Sousa",
+      "destinatario": "Chefe do Estado-Maior",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Amanda Cristina Miranda",
+      "destinatario": "Comandante Operacional",
+      "sexo": "F",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Leonardo Teixeira Leão",
+      "destinatario": "Comandante Operacional",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Joselito Oliveira de Paula",
+      "destinatario": "Comandante Operacional",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Júlio César Tóffoli",
+      "destinatario": "Comandante Operacional",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Adriano Marcos Miranda",
+      "destinatario": "Comandante Operacional",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Edirlei Viana da Silva",
+      "destinatario": "Comandante Operacional",
+      "sexo": "M",
+      "PG": "Coronel"
+    },
+    {
+      "nome": "Thiago Lacerda Duarte",
+      "destinatario": "Comandante Operacional",
+      "sexo": "M",
+      "PG": "Coronel"
+    }
+  ]
+}

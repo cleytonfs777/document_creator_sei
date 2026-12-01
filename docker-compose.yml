@@ -1,0 +1,62 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: ${KB_DB_USER}
+      POSTGRES_PASSWORD: ${KB_DB_PASSWORD}
+      POSTGRES_DB: ${KB_DB_NAME}
+    volumes:
+      - kbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "${KB_DB_USER}", "-d", "${KB_DB_NAME}"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  sei-api:
+    build: .
+    image: sei-automation-api:latest
+    container_name: sei-api
+    env_file: .env
+    environment:
+      HEADLESS: "true"
+      PORT: "3003"
+      KB_DATABASE_URL: postgresql://${KB_DB_USER}:${KB_DB_PASSWORD}@db:5432/${KB_DB_NAME}
+    ports:
+      - "3003:3003"
+    volumes:
+      - ./documentos:/app/documentos:ro
+      - ./dados:/app/dados:ro
+      - ./app:/app/app
+      - ./documento_modelo.html:/app/documento_modelo.html:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    init: true
+    ipc: host
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:3003/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  indexador:
+    build: .
+    image: sei-automation-api:latest
+    env_file: .env
+    environment:
+      KB_DATABASE_URL: postgresql://${KB_DB_USER}:${KB_DB_PASSWORD}@db:5432/${KB_DB_NAME}
+    volumes:
+      - ./documentos:/app/documentos:ro
+      - ./app:/app/app
+      - ./kb:/app/kb
+    depends_on:
+      db:
+        condition: service_healthy
+    command: sh -c "python -m kb schema && python -m kb tudo"
+    restart: "no"
+
+volumes:
+  kbdata:
